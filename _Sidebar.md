@@ -3,7 +3,7 @@
 **线性表**
 - 顺序表 [SeqList.c](https://github.com/UniFreak/AlgsZikaoNote/blob/master/SeqList.c)
 - 单链表 [LinkList.c](https://github.com/UniFreak/AlgsZikaoNote/blob/master/LinkList.c)
-- 循环链表 [CycleLinkList.c](https://github.com/UniFreak/AlgsZikaoNote/blob/master/CycleLinkList.c)
+- 循环链表 [CirLinkList.c](https://github.com/UniFreak/AlgsZikaoNote/blob/master/CirLinkList.c)
 - 双向循环链表 [DLinkList.c](https://github.com/UniFreak/AlgsZikaoNote/blob/master/DLinkList.c)
 
 **栈和队列**
