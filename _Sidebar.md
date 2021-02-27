@@ -34,7 +34,7 @@
 - 排序 [Sort.c](https://github.com/UniFreak/AlgsZikaoNote/blob/master/Sort.c)
 
 **查找**
-- 顺序表的查找 [Search.c](https://github.com/UniFreak/AlgsZikaoNote/blob/master/Search.c)
+- 顺序表, 二叉树的查找 [Search.c](https://github.com/UniFreak/AlgsZikaoNote/blob/master/Search.c)
 - B 树 [BTree.c](https://github.com/UniFreak/AlgsZikaoNote/blob/master/BTree.c)
 - 哈希表 [HashTable.c](https://github.com/UniFreak/AlgsZikaoNote/blob/master/HashTable.c)
 
